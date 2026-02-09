@@ -1,0 +1,1 @@
+INT_HEALTH=100;
